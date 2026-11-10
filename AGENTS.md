@@ -74,6 +74,10 @@ The best solutions feel almost obvious in hindsight — so logically simple and 
 - No defensive handling of deprecated or removed paths
 - If a path is wrong, delete it — don't preserve it behind a flag
 
+### Protect Secrets
+
+Never print, commit, or expose credentials, tokens, private keys, `.env` contents, or `auth.json`. Inspect only what is necessary for the task and redact sensitive values from output, diffs, examples, and reports. Never stage secret files; if a secret is found in tracked content, flag its location without reproducing the value.
+
 ### Read Before You Edit
 
 Never propose changes to code you haven't read. If you need to modify a file:

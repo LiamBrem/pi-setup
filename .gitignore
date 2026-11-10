@@ -16,4 +16,5 @@ bin/
 
 # Dependencies and OS files
 node_modules/
+*.log
 .DS_Store

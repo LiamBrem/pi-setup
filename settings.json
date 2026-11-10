@@ -1,13 +1,14 @@
 {
   "lastChangelogVersion": "1.5.2",
-  "theme": "rose-pine",
+  "theme": "catppuccin-mocha",
   "defaultProvider": "openai-codex",
   "defaultModel": "gpt-5.5",
   "packages": [
     "npm:pi-web-access",
     "npm:pi-subagents",
     "npm:pi-vimmode",
-    "npm:pi-themes-rose-pine"
+    "npm:pi-themes-rose-pine",
+    "npm:catppuccin-pi-theme"
   ],
   "extensionChangelogVersions": {
     "{\"source\":\"npm:pi-web-access\",\"scope\":\"user\"}": "0.47.0",
