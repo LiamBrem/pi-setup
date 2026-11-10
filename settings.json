@@ -8,7 +8,8 @@
     "npm:pi-subagents",
     "npm:pi-vimmode",
     "npm:pi-themes-rose-pine",
-    "npm:catppuccin-pi-theme"
+    "npm:catppuccin-pi-theme",
+    "npm:@latentminds/pi-quotas"
   ],
   "extensionChangelogVersions": {
     "{\"source\":\"npm:pi-web-access\",\"scope\":\"user\"}": "0.47.0",
