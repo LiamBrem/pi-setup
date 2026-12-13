@@ -17,7 +17,9 @@ Personal [Pi](https://pi.dev) configuration, stored in `~/.pi/agent`.
 - `AGENTS.md` — global instructions, coding conventions, and secret-handling rules.
 - `settings.json` — model, theme, and package preferences.
 - `prompts/` — `/ask <question>` for read-only answers; `/review [scope]` for read-only code reviews.
-- `skills/` — `commit` (Conventional Commits), `github` (`gh` workflows), and `skill-creator` (create and validate skills).
+- `skills/` — `teach-me` (single-session interactive walkthroughs), `socratic-tutor`,
+  `commit` (Conventional Commits), `github` (`gh` workflows), and `skill-creator`
+  (create and validate skills).
 
 Packages provide web access, subagents, Vim-style input, and Rosé Pine/Catppuccin themes. Read-only prompts are instructions, not a security sandbox.
 
